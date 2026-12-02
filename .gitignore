@@ -1,3 +1,18 @@
+# Python environment (rebuild it from requirements.txt)
 .venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
 .ipynb_checkpoints/
+
+# The assignment brief, not part of the submission
+README.pdf
+
+# Windows download tags (WSL) and editor/OS files
 *:Zone.Identifier
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
