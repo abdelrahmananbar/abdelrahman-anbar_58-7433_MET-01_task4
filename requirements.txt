@@ -1,0 +1,9 @@
+# Task 4: the packages the notebook needs. Python 3.12.
+# The notebook's Setup cell installs this file for you with pip.
+# By hand:
+#     pip install -r requirements.txt
+ipykernel==7.3.0
+nbformat==5.11.1
+numpy==2.5.4
+pandas==2.3.3
+plotly==7.1.0

@@ -1,0 +1,260 @@
+booking_id,booked_at,student_id,student_name,student_faculty,event_id,event_title,event_club,event_date,event_venue,total,payment,status,promo_code
+B0001,2026-09-28 15:46,60-3778,Nour Mansour,IET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,340.0,card,cancelled,
+B0002,2026-09-27 12:29,61-3826,Laila Adel,IET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,40.0,card,confirmed,
+B0003,2026-10-13 20:19,58-5324,Ziad Kamel,IET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,60.0,wallet,confirmed,
+B0004,2026-11-01 06:42,58-6052,Seif Ibrahim,Management,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,105.0,card,confirmed,CLUB10
+B0005,2026-10-28 19:06,58-9891,Ali Fouad,Management,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,20.0,cash,confirmed,
+B0006,2026-11-16 14:18,58-1801,Karim Kamel,IET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,240.0,card,cancelled,
+B0007,2026-10-28 10:39,58-1801,Karim Kamel,IET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,75.0,card,confirmed,EARLY
+B0008,2026-10-06 19:05,58-1801,Karim Kamel,IET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,40.0,card,confirmed,
+B0009,2026-10-06 02:31,61-4480,Hana Lotfy,Pharmacy,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,120.0,cash,confirmed,
+B0010,2026-10-07 09:50,59-2631,Salma Mansour,IET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,135.0,cash,confirmed,
+B0012,2026-10-22 08:44,58-2307,Farida Hassan,Pharmacy,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,100.0,cash,confirmed,EARLY
+B0013,2026-11-18 07:59,58-2358,Youssef Adel,MET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,75.0,cash,confirmed,EARLY
+B0014,2026-10-15 01:41,61-2506,Ali Ragab,Pharmacy,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,75.0,cash,confirmed,
+B0015,2026-11-02 23:35,59-1400,Seif Mansour,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,10.0,cash,confirmed,CLUB10
+B0017,2026-11-15 02:24,59-5855,Ziad Fouad,EMS,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,70.0,card,confirmed,CLUB10
+B0018,2026-10-28 02:54,61-2994,Karim Adel,MET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,card,confirmed,
+B0019,2026-10-29 19:17,59-7828,Omar Adel,MET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,60.0,wallet,confirmed,
+B0020,2026-11-02 05:50,58-4686,Hana Shawky,Pharmacy,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,card,cancelled,EARLY
+B0021,2026-11-10 06:26,58-2720,Laila Fouad,MET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,180.0,wallet,confirmed,EARLY
+B0022,2026-10-26 23:10,58-6594,Ahmed Fouad,MET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,25.0,card,confirmed,
+B0023,2026-09-25 14:02,60-6114,Ziad Ibrahim,MET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,120.0,card,confirmed,
+B0025,2026-11-07 03:13,59-5855,Ziad Fouad,EMS,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,80.0,cash,confirmed,
+B0026,2026-10-12 12:23,61-8741,Farida Ibrahim,EMS,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,300.0,card,confirmed,
+B0027,2026-10-03 06:43,58-6936,Farida Hassan,IET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,90.0,card,cancelled,
+B0028,2026-11-05 13:57,61-3081,Ahmed Adel,EMS,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,80.0,card,confirmed,CLUB10
+B0029,2026-10-01 21:42,58-2500,Omar Saeed,IET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,wallet,cancelled,
+B0030,2026-10-18 01:46,60-8498,Ahmed Nasser,MET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,20.0,card,confirmed,
+B0031,2026-10-13 11:17,60-8933,Jana Lotfy,Pharmacy,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,800.0,wallet,confirmed,
+B0032,2026-11-19 07:06,59-1930,Karim Zaki,IET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,30.0,card,confirmed,EARLY
+B0033,2026-10-22 07:58,58-5042,Salma Lotfy,Pharmacy,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,20.0,card,confirmed,
+B0034,2026-10-29 23:03,59-5855,Ziad Fouad,EMS,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,70.0,cash,confirmed,
+B0035,2026-11-10 11:33,61-2506,Ali Ragab,Pharmacy,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,135.0,cash,confirmed,
+B0036,2026-11-14 09:14,61-8929,Nour Nasser,EMS,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,250.0,cash,confirmed,CLUB10
+B0037,2026-10-23 16:02,61-9866,Laila Mansour,IET,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,750.0,card,confirmed,CLUB10
+B0038,2026-11-08 01:56,59-8652,Hana Adel,EMS,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,70.0,card,confirmed,
+B0039,2026-10-20 11:38,59-5401,Ziad Shawky,EMS,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,15.0,cash,confirmed,EARLY
+B0040,2026-10-29 15:58,60-9915,Seif Ibrahim,EMS,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,cash,confirmed,
+B0041,2026-10-03 10:09,58-9192,Nour Adel,Pharmacy,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,300.0,card,confirmed,
+B0042,2026-11-05 12:37,61-8559,Salma Mansour,EMS,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,120.0,card,confirmed,
+B0043,2026-10-30 17:49,58-2165,Farida Hassan,Management,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,80.0,card,confirmed,CLUB10
+B0044,2026-10-18 18:29,59-7828,Omar Adel,MET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,100.0,cash,confirmed,
+B0045,2026-10-15 17:47,59-2631,Salma Mansour,IET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,100.0,card,confirmed,
+B0046,2026-11-03 02:48,60-8657,Ahmed Saeed,MET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,100.0,card,confirmed,CLUB10
+B0047,2026-10-29 23:16,58-1449,Farida Mansour,EMS,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,cash,confirmed,
+B0048,2026-10-06 18:00,59-5855,Ziad Fouad,EMS,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,90.0,card,confirmed,
+B0050,2026-11-18 22:40,60-3209,Mohamed Hassan,Pharmacy,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,330.0,cash,confirmed,
+B0051,2026-10-30 16:25,58-5042,Salma Lotfy,Pharmacy,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,25.0,card,confirmed,
+B0052,2026-10-16 19:32,60-9715,Omar Saeed,EMS,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,100.0,card,confirmed,
+B0053,2026-11-06 21:30,61-2575,Ali Ibrahim,IET,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,120.0,wallet,confirmed,EARLY
+B0054,2026-10-27 21:50,61-9205,Farida Ragab,Pharmacy,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,80.0,card,confirmed,
+B0055,2026-10-18 00:51,59-5495,Hana Mansour,Management,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,20.0,card,confirmed,
+B0056,2026-10-15 01:14,60-2256,Karim Saeed,EMS,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,45.0,card,confirmed,
+B0058,2026-10-14 16:24,61-6904,Karim Adel,EMS,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,160.0,card,confirmed,
+B0059,2026-10-03 13:18,61-5250,Malak Lotfy,MET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,90.0,wallet,confirmed,
+B0061,2026-10-24 15:48,58-6594,Ahmed Fouad,MET,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,60.0,card,confirmed,
+B0062,2026-10-23 08:11,59-9562,Karim Zaki,MET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,10.0,card,confirmed,
+B0063,2026-11-17 17:26,58-5042,Salma Lotfy,Pharmacy,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,cash,confirmed,
+B0064,2026-10-27 04:47,59-9035,Hana Adel,Management,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,60.0,card,confirmed,EARLY
+B0065,2026-10-18 08:17,59-1930,Karim Zaki,IET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,40.0,wallet,confirmed,
+B0066,2026-11-22 06:53,60-6183,Hana Mansour,MET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,105.0,card,confirmed,
+B0067,2026-11-13 06:35,61-5250,Malak Lotfy,MET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,395.0,card,confirmed,
+B0068,2026-11-05 16:30,58-1449,Farida Mansour,EMS,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,40.0,wallet,confirmed,CLUB10
+B0069,2026-10-29 10:24,59-4347,Ali Nasser,IET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,card,confirmed,CLUB10
+B0070,2026-10-17 15:04,58-9192,Nour Adel,Pharmacy,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,20.0,card,cancelled,
+B0071,2026-11-18 05:05,61-9380,Ahmed Kamel,Management,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,60.0,card,confirmed,
+B0072,2026-11-02 08:50,61-4480,Hana Lotfy,Pharmacy,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,120.0,card,confirmed,
+B0073,2026-10-15 00:28,58-3475,Mohamed Shawky,Pharmacy,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,150.0,card,confirmed,
+B0074,2026-10-26 09:42,58-2720,Laila Fouad,MET,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,80.0,card,confirmed,EARLY
+B0075,2026-10-29 00:31,58-6052,Seif Ibrahim,Management,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,card,confirmed,
+B0076,2026-10-27 13:56,59-8652,Hana Adel,EMS,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,240.0,card,confirmed,CLUB10
+B0077,2026-10-08 01:20,58-2773,Seif Kamel,IET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,45.0,wallet,confirmed,
+B0078,2026-09-25 14:34,58-5324,Ziad Kamel,IET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,40.0,card,confirmed,
+B0079,2026-10-08 23:59,61-8254,Hana Ragab,EMS,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,200.0,card,confirmed,
+B0080,2026-10-14 02:22,61-3826,Laila Adel,IET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,card,confirmed,
+B0081,2026-11-08 23:54,61-1982,Malak Ragab,Pharmacy,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,270.0,cash,confirmed,CLUB10
+B0082,2026-10-04 20:57,58-9192,Nour Adel,Pharmacy,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,100.0,wallet,confirmed,
+B0083,2026-11-14 05:43,58-2165,Farida Hassan,Management,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,card,confirmed,EARLY
+B0084,2026-10-09 11:11,60-3720,Karim Mansour,EMS,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,240.0,cash,confirmed,
+B0085,2026-11-13 15:34,61-7940,Nour Ibrahim,IET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,410.0,card,confirmed,CLUB10
+B0086,2026-09-29 06:52,60-6796,Farida Mansour,IET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,160.0,card,cancelled,
+B0087,2026-11-14 09:49,58-9192,Nour Adel,Pharmacy,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,125.0,card,confirmed,
+B0088,2026-10-20 05:41,58-8953,Omar Kamel,Pharmacy,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,80.0,cash,confirmed,
+B0089,2026-10-27 23:48,58-2500,Omar Saeed,IET,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,310.0,card,confirmed,CLUB10
+B0091,2026-10-21 20:01,61-4695,Omar Ragab,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,20.0,card,confirmed,EARLY
+B0092,2026-11-21 07:25,61-7940,Nour Ibrahim,IET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,60.0,wallet,confirmed,
+B0093,2026-10-31 02:02,59-2821,Omar Fouad,MET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,215.0,wallet,confirmed,
+B0094,2026-10-31 23:01,61-8762,Jana Kamel,EMS,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,wallet,confirmed,
+B0095,2026-10-26 21:58,61-8741,Farida Ibrahim,EMS,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,200.0,card,confirmed,CLUB10
+B0096,2026-10-07 05:10,60-5289,Malak Ragab,MET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,15.0,card,confirmed,
+B0097,2026-11-04 16:19,58-1449,Farida Mansour,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,60.0,cash,confirmed,
+B0098,2026-11-14 08:30,58-2307,Farida Hassan,Pharmacy,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,card,confirmed,
+B0099,2026-10-27 12:36,59-9035,Hana Adel,Management,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,800.0,cash,confirmed,
+B0100,2026-10-02 15:29,59-7746,Ziad Ibrahim,Pharmacy,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,15.0,card,confirmed,
+B0102,2026-11-15 13:01,59-5038,Salma Lotfy,Management,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,cash,confirmed,CLUB10
+B0103,2026-11-18 12:44,58-8953,Omar Kamel,Pharmacy,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,90.0,card,confirmed,EARLY
+B0104,2026-10-29 08:21,58-2773,Seif Kamel,IET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,360.0,card,confirmed,
+B0105,2026-10-08 01:59,61-9205,Farida Ragab,Pharmacy,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,320.0,cash,confirmed,
+B0107,2026-10-27 04:41,61-8559,Salma Mansour,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,50.0,card,confirmed,EARLY
+B0108,2026-11-06 21:15,59-8056,Ziad Lotfy,Management,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,360.0,wallet,confirmed,CLUB10
+B0109,2026-11-11 03:19,59-7408,Mariam Ibrahim,MET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,140.0,cash,confirmed,CLUB10
+B0110,2026-09-30 13:21,60-3778,Nour Mansour,IET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,400.0,cash,confirmed,
+B0111,2026-11-09 23:59,60-2853,Laila Saeed,Pharmacy,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,90.0,card,confirmed,CLUB10
+B0112,2026-10-18 17:30,60-5289,Malak Ragab,MET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,30.0,wallet,confirmed,
+B0113,2026-11-08 19:17,59-7408,Mariam Ibrahim,MET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,90.0,wallet,confirmed,CLUB10
+B0114,2026-10-14 08:33,60-6183,Hana Mansour,MET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,75.0,card,confirmed,
+B0115,2026-10-19 02:18,59-7828,Omar Adel,MET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,75.0,wallet,cancelled,
+B0117,2026-11-01 20:30,61-5862,Ziad Fouad,IET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,cash,confirmed,
+B0118,2026-10-27 19:58,59-5855,Ziad Fouad,EMS,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,100.0,wallet,confirmed,CLUB10
+B0119,2026-11-01 08:26,58-8904,Karim Shawky,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,40.0,wallet,confirmed,
+B0120,2026-10-25 09:51,58-6480,Ziad Fouad,MET,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,100.0,card,confirmed,CLUB10
+B0121,2026-10-16 04:14,58-5324,Ziad Kamel,IET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,cash,confirmed,
+B0122,2026-10-18 03:28,61-8741,Farida Ibrahim,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,60.0,wallet,cancelled,
+B0123,2026-11-03 21:41,59-9035,Hana Adel,Management,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,25.0,card,confirmed,CLUB10
+B0124,2026-11-07 18:42,58-2773,Seif Kamel,IET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,360.0,card,confirmed,
+B0125,2026-10-20 01:05,58-1324,Nour Fouad,MET,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,130.0,card,cancelled,EARLY
+B0126,2026-10-17 17:09,60-2267,Ali Mansour,EMS,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,card,confirmed,
+B0127,2026-11-01 19:19,58-9362,Jana Shawky,Pharmacy,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,25.0,card,confirmed,EARLY
+B0128,2026-11-02 17:50,58-8904,Karim Shawky,EMS,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,40.0,card,confirmed,
+B0129,2026-10-27 15:43,58-1801,Karim Kamel,IET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,25.0,cash,confirmed,EARLY
+B0131,2026-11-02 10:49,59-7828,Omar Adel,MET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,180.0,card,confirmed,
+B0132,2026-10-23 10:35,59-1930,Karim Zaki,IET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,wallet,confirmed,EARLY
+B0133,2026-11-13 05:56,58-5324,Ziad Kamel,IET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,105.0,card,cancelled,EARLY
+B0134,2026-10-08 05:24,58-6594,Ahmed Fouad,MET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,card,cancelled,
+B0135,2026-10-29 18:56,60-9261,Malak Nasser,IET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,card,confirmed,
+B0136,2026-10-10 22:39,59-2631,Salma Mansour,IET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,60.0,card,confirmed,
+B0137,2026-09-27 14:17,61-8977,Ali Hassan,EMS,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,120.0,wallet,cancelled,
+B0138,2026-11-08 00:03,59-5495,Hana Mansour,Management,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,140.0,card,cancelled,
+B0139,2026-11-05 23:21,61-9380,Ahmed Kamel,Management,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,60.0,wallet,confirmed,EARLY
+B0140,2026-10-01 01:59,59-5855,Ziad Fouad,EMS,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,wallet,confirmed,
+B0141,2026-10-22 09:04,58-3475,Mohamed Shawky,Pharmacy,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,120.0,wallet,confirmed,
+B0143,2026-10-30 01:38,61-9386,Farida Ragab,Management,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,40.0,card,confirmed,
+B0144,2026-10-04 03:49,60-6183,Hana Mansour,MET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,100.0,card,confirmed,
+B0145,2026-11-19 04:05,59-1930,Karim Zaki,IET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,225.0,cash,confirmed,EARLY
+B0146,2026-11-08 14:16,58-7848,Nour Adel,Pharmacy,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,40.0,wallet,confirmed,
+B0147,2026-10-30 14:08,59-1139,Malak Mansour,EMS,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,120.0,cash,confirmed,
+B0148,2026-10-28 14:58,60-7418,Seif Hassan,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,10.0,wallet,confirmed,
+B0149,2026-10-28 13:12,58-1324,Nour Fouad,MET,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,20.0,wallet,confirmed,
+B0150,2026-11-20 17:47,61-8612,Laila Hassan,MET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,330.0,wallet,confirmed,
+B0151,2026-10-21 23:38,60-5289,Malak Ragab,MET,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,850.0,card,confirmed,
+B0152,2026-10-18 18:55,60-6796,Farida Mansour,IET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,70.0,card,confirmed,
+B0153,2026-10-26 14:43,58-7848,Nour Adel,Pharmacy,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,cash,confirmed,
+B0154,2026-10-22 01:00,59-3239,Farida Ibrahim,Management,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,20.0,cash,confirmed,
+B0155,2026-11-21 02:03,58-6936,Farida Hassan,IET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,75.0,wallet,confirmed,CLUB10
+B0156,2026-11-02 18:46,59-1400,Seif Mansour,EMS,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,140.0,wallet,confirmed,CLUB10
+B0157,2026-10-25 00:44,58-2720,Laila Fouad,MET,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,400.0,wallet,cancelled,CLUB10
+B0158,2026-11-15 19:54,58-6538,Ziad Fouad,MET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,75.0,card,confirmed,EARLY
+B0159,2026-10-13 03:57,61-5250,Malak Lotfy,MET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,100.0,cash,confirmed,
+B0160,2026-11-14 11:17,58-8904,Karim Shawky,EMS,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,60.0,wallet,confirmed,
+B0161,2026-11-05 03:18,59-1989,Malak Lotfy,MET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,150.0,wallet,confirmed,
+B0162,2026-11-07 23:35,60-5289,Malak Ragab,MET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,125.0,cash,confirmed,
+B0163,2026-10-03 23:08,61-2506,Ali Ragab,Pharmacy,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,300.0,wallet,confirmed,
+B0164,2026-09-27 07:05,59-7828,Omar Adel,MET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,480.0,card,confirmed,
+B0165,2026-10-18 09:12,61-8612,Laila Hassan,MET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,60.0,wallet,cancelled,
+B0166,2026-10-14 23:32,59-4010,Ahmed Shawky,Management,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,card,confirmed,
+B0167,2026-10-28 05:22,58-2773,Seif Kamel,IET,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,100.0,card,confirmed,
+B0169,2026-11-04 21:56,59-2547,Ahmed Shawky,IET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,160.0,card,confirmed,
+B0170,2026-10-22 21:12,59-7408,Mariam Ibrahim,MET,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,40.0,card,confirmed,EARLY
+B0171,2026-10-17 03:48,58-1324,Nour Fouad,MET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,cash,confirmed,
+B0172,2026-10-25 08:41,58-7109,Laila Lotfy,MET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,75.0,cash,confirmed,
+B0173,2026-11-10 11:21,60-1319,Youssef Kamel,EMS,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,200.0,cash,confirmed,EARLY
+B0174,2026-10-18 08:49,58-1801,Karim Kamel,IET,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,100.0,cash,confirmed,
+B0175,2026-11-24 17:09,59-8301,Malak Lotfy,Management,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,90.0,card,cancelled,
+B0176,2026-10-29 06:39,60-7098,Laila Zaki,Pharmacy,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,card,cancelled,
+B0177,2026-11-09 15:58,60-1319,Youssef Kamel,EMS,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,105.0,card,confirmed,EARLY
+B0178,2026-11-11 17:42,58-7109,Laila Lotfy,MET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,285.0,card,confirmed,
+B0179,2026-11-02 20:05,59-4010,Ahmed Shawky,Management,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,70.0,card,confirmed,CLUB10
+B0180,2026-10-02 23:45,61-6904,Karim Adel,EMS,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,40.0,cash,confirmed,
+B0181,2026-10-05 07:47,61-9205,Farida Ragab,Pharmacy,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,220.0,card,confirmed,
+B0182,2026-11-22 12:31,61-8929,Nour Nasser,EMS,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,150.0,cash,confirmed,
+B0183,2026-11-12 11:59,61-8559,Salma Mansour,EMS,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,180.0,card,confirmed,CLUB10
+B0184,2026-11-06 15:35,61-3081,Ahmed Adel,EMS,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,195.0,wallet,confirmed,CLUB10
+B0185,2026-10-11 07:20,60-5204,Malak Nasser,Management,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,15.0,cash,confirmed,
+B0186,2026-10-28 04:47,59-9152,Seif Nasser,Pharmacy,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,10.0,card,confirmed,EARLY
+B0188,2026-11-13 18:39,60-2256,Karim Saeed,EMS,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,215.0,wallet,confirmed,
+B0189,2026-10-06 18:25,61-6904,Karim Adel,EMS,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,wallet,confirmed,
+B0191,2026-10-23 22:19,58-2720,Laila Fouad,MET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,25.0,wallet,confirmed,
+B0192,2026-10-24 06:06,59-8652,Hana Adel,EMS,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,600.0,card,confirmed,CLUB10
+B0193,2026-10-16 22:13,61-1982,Malak Ragab,Pharmacy,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,cash,confirmed,
+B0194,2026-11-06 03:18,58-8706,Mohamed Lotfy,Pharmacy,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,cash,confirmed,CLUB10
+B0195,2026-10-18 08:34,61-4695,Omar Ragab,EMS,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,75.0,wallet,confirmed,
+B0196,2026-10-22 14:12,59-6884,Omar Lotfy,Pharmacy,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,80.0,wallet,confirmed,
+B0197,2026-10-30 10:20,61-9866,Laila Mansour,IET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,40.0,card,confirmed,EARLY
+B0198,2026-11-07 23:26,61-8762,Jana Kamel,EMS,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,75.0,card,confirmed,
+B0199,2026-10-25 20:39,58-8953,Omar Kamel,Pharmacy,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,100.0,card,confirmed,
+B0200,2026-11-06 22:14,59-5495,Hana Mansour,Management,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,150.0,card,confirmed,CLUB10
+B0201,2026-10-16 05:03,58-7848,Nour Adel,Pharmacy,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,25.0,wallet,confirmed,
+B0202,2026-10-30 01:06,58-2165,Farida Hassan,Management,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,25.0,cash,confirmed,
+B0203,2026-11-06 16:38,58-6936,Farida Hassan,IET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,cash,confirmed,EARLY
+B0204,2026-11-19 23:52,61-8559,Salma Mansour,EMS,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,150.0,wallet,confirmed,
+B0205,2026-10-29 20:19,60-5289,Malak Ragab,MET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,10.0,wallet,confirmed,CLUB10
+B0206,2026-10-28 09:10,60-5121,Hana Kamel,MET,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,80.0,cash,confirmed,
+B0207,2026-11-10 19:03,60-2853,Laila Saeed,Pharmacy,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,60.0,wallet,confirmed,
+B0208,2026-10-28 05:54,58-8904,Karim Shawky,EMS,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,wallet,confirmed,
+B0209,2026-10-06 02:30,58-2720,Laila Fouad,MET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,200.0,cash,confirmed,
+B0210,2026-11-05 04:17,61-5862,Ziad Fouad,IET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,75.0,wallet,confirmed,EARLY
+B0211,2026-10-26 17:39,61-1982,Malak Ragab,Pharmacy,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,20.0,cash,confirmed,CLUB10
+B0212,2026-10-10 20:44,60-5289,Malak Ragab,MET,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,800.0,cash,confirmed,
+B0213,2026-10-19 11:01,61-4695,Omar Ragab,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,40.0,card,confirmed,
+B0214,2026-10-31 04:18,58-2773,Seif Kamel,IET,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,40.0,cash,confirmed,EARLY
+B0216,2026-10-20 02:11,59-7828,Omar Adel,MET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,100.0,cash,cancelled,CLUB10
+B0217,2026-10-17 10:03,61-4530,Youssef Shawky,Management,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,50.0,wallet,cancelled,
+B0218,2026-11-15 23:08,60-9234,Ali Lotfy,Pharmacy,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,card,confirmed,
+B0219,2026-11-06 07:36,59-9562,Karim Zaki,MET,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,20.0,cash,confirmed,EARLY
+B0220,2026-11-04 13:33,60-4614,Nour Zaki,IET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,cash,confirmed,
+B0222,2026-10-15 02:46,60-5204,Malak Nasser,Management,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,130.0,card,confirmed,
+B0223,2026-10-08 01:27,61-8741,Farida Ibrahim,EMS,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,40.0,cash,cancelled,
+B0224,2026-10-17 15:11,61-2506,Ali Ragab,Pharmacy,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,60.0,card,confirmed,
+B0225,2026-10-19 07:22,60-3720,Karim Mansour,EMS,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,120.0,card,confirmed,
+B0226,2026-10-02 14:16,61-6747,Seif Mansour,IET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,80.0,card,confirmed,
+B0227,2026-11-17 15:32,60-8657,Ahmed Saeed,MET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,360.0,card,confirmed,EARLY
+B0228,2026-10-29 09:13,61-8741,Farida Ibrahim,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,60.0,card,confirmed,
+B0229,2026-11-02 05:34,59-1930,Karim Zaki,IET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,80.0,card,confirmed,EARLY
+B0230,2026-10-30 19:16,61-8977,Ali Hassan,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,50.0,cash,confirmed,CLUB10
+B0231,2026-11-01 17:56,61-5250,Malak Lotfy,MET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,20.0,wallet,confirmed,
+B0232,2026-10-16 03:36,58-5324,Ziad Kamel,IET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,card,confirmed,
+B0234,2026-11-03 11:47,60-9261,Malak Nasser,IET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,40.0,cash,confirmed,EARLY
+B0235,2026-10-29 02:36,58-6052,Seif Ibrahim,Management,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,360.0,card,confirmed,
+B0236,2026-10-19 06:48,58-2720,Laila Fouad,MET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,25.0,cash,confirmed,
+B0237,2026-11-05 19:32,59-9562,Karim Zaki,MET,EV-06,Line-follower Challenge,Robotics,2026-11-12,Hall A,160.0,card,confirmed,EARLY
+B0238,2026-10-04 14:37,60-7098,Laila Zaki,Pharmacy,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,105.0,cash,confirmed,
+B0239,2026-11-11 09:45,60-6796,Farida Mansour,IET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,30.0,card,confirmed,
+B0240,2026-11-19 19:36,61-8559,Salma Mansour,EMS,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,120.0,card,confirmed,
+B0242,2026-10-09 05:28,61-8559,Salma Mansour,EMS,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,card,confirmed,
+B0243,2026-11-06 21:36,60-6796,Farida Mansour,IET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,165.0,card,cancelled,
+B0244,2026-11-11 23:04,61-8741,Farida Ibrahim,EMS,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,375.0,card,confirmed,EARLY
+B0245,2026-10-20 23:32,60-9261,Malak Nasser,IET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,cash,confirmed,CLUB10
+B0246,2026-10-19 18:43,58-1324,Nour Fouad,MET,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,240.0,wallet,cancelled,
+B0247,2026-11-21 21:22,61-5862,Ziad Fouad,IET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,150.0,cash,confirmed,
+B0248,2026-10-19 07:50,59-8241,Hana Nasser,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,30.0,card,confirmed,
+B0249,2026-10-15 11:31,59-5401,Ziad Shawky,EMS,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,400.0,wallet,confirmed,
+B0250,2026-11-24 16:36,60-7098,Laila Zaki,Pharmacy,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,150.0,wallet,confirmed,EARLY
+B0251,2026-11-13 11:33,58-7213,Farida Fouad,EMS,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,75.0,cash,confirmed,
+B0253,2026-10-25 22:20,59-1989,Malak Lotfy,MET,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,25.0,card,confirmed,CLUB10
+B0254,2026-09-25 12:57,60-4614,Nour Zaki,IET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,460.0,wallet,confirmed,
+B0255,2026-10-27 10:57,59-5855,Ziad Fouad,EMS,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,50.0,cash,confirmed,CLUB10
+B0256,2026-10-01 18:31,59-5401,Ziad Shawky,EMS,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,15.0,cash,confirmed,
+B0257,2026-11-05 15:56,58-5060,Mariam Zaki,MET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,60.0,card,confirmed,CLUB10
+B0258,2026-10-14 20:46,58-1324,Nour Fouad,MET,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,card,confirmed,
+B0259,2026-11-07 05:52,60-8498,Ahmed Nasser,MET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,90.0,wallet,confirmed,EARLY
+B0260,2026-11-14 08:06,59-4010,Ahmed Shawky,Management,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,160.0,card,confirmed,CLUB10
+B0261,2026-10-09 06:01,60-9715,Omar Saeed,EMS,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,160.0,wallet,confirmed,
+B0262,2026-11-16 05:01,60-6858,Seif Hassan,EMS,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,120.0,wallet,confirmed,
+B0263,2026-10-08 04:20,59-9152,Seif Nasser,Pharmacy,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,100.0,cash,confirmed,
+B0264,2026-10-20 03:18,58-1801,Karim Kamel,IET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,80.0,card,confirmed,CLUB10
+B0265,2026-10-19 12:41,58-7848,Nour Adel,Pharmacy,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,40.0,wallet,confirmed,
+B0266,2026-11-22 21:05,58-1801,Karim Kamel,IET,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,60.0,card,confirmed,CLUB10
+B0267,2026-10-03 20:05,60-3778,Nour Mansour,IET,EV-01,Robotics Demo Day,Robotics,2026-10-15,Hall A,200.0,wallet,confirmed,
+B0268,2026-11-03 05:22,58-1324,Nour Fouad,MET,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,105.0,wallet,cancelled,
+B0269,2026-11-14 06:41,59-7746,Ziad Ibrahim,Pharmacy,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,35.0,cash,confirmed,
+B0270,2026-10-29 23:34,58-7279,Nour Shawky,Management,EV-04,Five-a-side Cup,Football,2026-11-05,Sports field,50.0,cash,confirmed,CLUB10
+B0271,2026-11-01 11:38,60-2267,Ali Mansour,EMS,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,20.0,card,confirmed,CLUB10
+B0272,2026-11-03 22:02,59-5855,Ziad Fouad,EMS,EV-07,Open Mic Night,Music,2026-11-19,Cafeteria stage,160.0,wallet,confirmed,EARLY
+B0273,2026-10-22 19:44,61-8612,Laila Hassan,MET,EV-03,Autumn Concert,Music,2026-10-29,Open-air theatre,200.0,cash,confirmed,
+B0274,2026-11-16 15:04,59-8241,Hana Nasser,EMS,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,75.0,card,confirmed,
+B0275,2026-11-06 21:20,58-8953,Omar Kamel,Pharmacy,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,75.0,card,confirmed,EARLY
+B0276,2026-10-19 15:17,60-9715,Omar Saeed,EMS,EV-02,Inter-faculty Debate Final,Debate,2026-10-22,Auditorium,30.0,card,confirmed,
+B0277,2026-11-12 02:09,58-7848,Nour Adel,Pharmacy,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,150.0,card,confirmed,CLUB10
+B0279,2026-10-24 03:10,60-6796,Farida Mansour,IET,EV-05,Blitz Chess Open,Chess,2026-11-07,C7.201,60.0,wallet,confirmed,
+B0280,2026-11-07 01:43,59-5401,Ziad Shawky,EMS,EV-08,Model UN Debate,Debate,2026-11-26,Auditorium,75.0,card,cancelled,CLUB10
